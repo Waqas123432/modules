@@ -1,1 +1,1 @@
-variable "k8s_config" {}
+variable "infra_config" {}
